@@ -1,0 +1,13 @@
+# infraga-sph -eig_search summary:
+# 	profile: D:/seisman/program/AES_explosion_Yield/data/atmo/ncpag2s_20221010130000_+35.92070_-87.65830.met
+# 	source location (lat, lon, alt): 35.9207, -87.6583, 0.225
+# 	receiver location (lat, lon, alt): 32.6368, -89.0573, 0.225
+# 	inclination range: 0.5, 60
+# 	bounces: 0, 3
+#	ground elevation: 0.225
+# 	damping: 0.001
+# 	frequency: 0.1
+# 	S&B atten coeff: 1
+# incl [deg]	az [deg]	n_b	lat_0 [deg]	lon_0 [deg]	time [s]	cel [km/s]	turning ht [km]	inclination [deg]	back azimuth [deg]	trans. coeff. [dB]	absorption [dB]
+9.2722623	-157.66061	0	32.636439	-89.057461	1523.5791	0.2540629	109.18663	9.5410693	21.452686	-45.253748	-1.7925768
+9.2768789	-157.66088	0	32.636776	-89.057293	1523.461	0.25405601	109.18714	9.5454976	21.452512	-45.063071	-1.792742
